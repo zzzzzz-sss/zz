@@ -1,0 +1,20 @@
+audio:
+  sample_rate: 16000
+  window_size_ms: 30
+  stride_ms: 10
+  num_mfcc_features: 40
+
+model:
+  architecture: "mixconv_streaming"
+  quantization_type: "int8"
+
+detection:
+  probability_threshold: 0.80
+  min_detections_in_window: 2
+  cooldown_ms: 1000
+
+training:
+  optimizer: "adam"
+  learning_rate: 0.001
+  batch_size: 32
+  epochs: 50
